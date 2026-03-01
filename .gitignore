@@ -1,0 +1,15 @@
+deploy/.env.prod
+backend/.env
+frontend/.env.local
+backend/target/
+backend/*.jar
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/coverage/
+backend/.idea/
+frontend/.idea/
+*.iml
+*.log
+.DS_Store
